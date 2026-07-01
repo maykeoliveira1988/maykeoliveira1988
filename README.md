@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Olá, eu sou Mayke da Silva Oliveira
 
-<!--
-**maykeoliveira1988/maykeoliveira1988** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Sobre mim
+- 💻 Técnico em Informática
+- 🎓 4 períodos de Ciência da Computação
+- 🔄 Em transição para Análise de Dados
+- 📊 Aprendendo Python, SQL e Power BI
 
-Here are some ideas to get you started:
+## Meus projetos
+Aqui estão os projetos que estou desenvolvendo:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projeto 1: Análise de Vendas de Supermercado
+*(em breve)*
+
+### Projeto 2: Dashboard de E-commerce
+*(em breve)*
+
+## Onde me encontrar
+- LinkedIn: https://www.linkedin.com/in/maykeoliveira
+- Email: maykeoliveira1988@gmail.com
